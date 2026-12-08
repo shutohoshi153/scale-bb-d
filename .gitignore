@@ -31,3 +31,6 @@ reproduction/generational/EAS/data/lifetable/
 .DS_Store
 Thumbs.db
 *:Zone.Identifier
+
+# Claude Code (per-user settings, skills): not tracked
+.claude/
